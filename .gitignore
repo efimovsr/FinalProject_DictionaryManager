@@ -1,0 +1,16 @@
+# Папки, які не треба пушити
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vspscc
+*.vssscc
+*.log
+
+# Файли конфігурації VS
+*.csproj.user
+
+# Зайві файли
+*.DS_Store
+Thumbs.db
