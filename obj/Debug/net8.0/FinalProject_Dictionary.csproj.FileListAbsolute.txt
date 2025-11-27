@@ -1,0 +1,14 @@
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.AssemblyInfoInputs.cache
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.AssemblyInfo.cs
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.csproj.CoreCompileInputs.cache
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\bin\Debug\net8.0\FinalProject_Dictionary.exe
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\bin\Debug\net8.0\FinalProject_Dictionary.deps.json
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\bin\Debug\net8.0\FinalProject_Dictionary.runtimeconfig.json
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\bin\Debug\net8.0\FinalProject_Dictionary.dll
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\bin\Debug\net8.0\FinalProject_Dictionary.pdb
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.dll
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\refint\FinalProject_Dictionary.dll
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.pdb
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\FinalProject_Dictionary.genruntimeconfig.cache
+C:\Users\s.yefimov\source\repos\FinalProject_Dictionary\obj\Debug\net8.0\ref\FinalProject_Dictionary.dll

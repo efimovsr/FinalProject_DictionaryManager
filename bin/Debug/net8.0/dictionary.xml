@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DictionaryCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Dictionary>
+    <Name>EN-UA</Name>
+    <Words>
+      <Word>
+        <Original>apple</Original>
+        <Translation>яблуко</Translation>
+      </Word>
+      <Word>
+        <Original>gym</Original>
+        <Translation>тренажерний зал</Translation>
+      </Word>
+    </Words>
+  </Dictionary>
+</DictionaryCollection>
